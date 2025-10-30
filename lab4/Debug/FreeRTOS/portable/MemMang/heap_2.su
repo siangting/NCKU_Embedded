@@ -1,0 +1,6 @@
+../FreeRTOS/portable/MemMang/heap_2.c:133:7:pvPortMalloc	144	static
+../FreeRTOS/portable/MemMang/heap_2.c:232:6:vPortFree	40	static
+../FreeRTOS/portable/MemMang/heap_2.c:259:8:xPortGetFreeHeapSize	4	static
+../FreeRTOS/portable/MemMang/heap_2.c:265:6:vPortInitialiseBlocks	4	static
+../FreeRTOS/portable/MemMang/heap_2.c:271:13:prvHeapInit	16	static
+../FreeRTOS/portable/MemMang/heap_2.c:296:6:vPrintFreeList	160	static
